@@ -2,17 +2,15 @@
 
 Simple Express REST API with JWT authentication and local SQLite storage.
 
-## Setup
-
-Clone the repository:
-
+## Clone the repository
+```bash
 git clone https://github.com/YOUR_USERNAME/keeper-app.git
-
-Navigate into the project folder:
-
+```
+## Setup
+### Navigate into the project folder:
+```bash
 cd REST API with JWT Auth
-
-
+```
 ## Run
 
 ```bash
