@@ -4,10 +4,14 @@ Simple Express REST API with JWT authentication and local SQLite storage.
 
 ## Setup
 
-```bash
-cd /Users/Ahmadi/Desktop/React/REST-API-With-JWT-Auth
-npm install
-```
+Clone the repository:
+
+git clone https://github.com/YOUR_USERNAME/keeper-app.git
+
+Navigate into the project folder:
+
+cd REST API with JWT Auth
+
 
 ## Run
 
